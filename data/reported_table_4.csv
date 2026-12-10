@@ -1,0 +1,13 @@
+Molecular input,Group,Sample IDs,Reservoir composition,Spectral co-membership,Spectral exact recovery
+Biomarker,A,S14–S17,Fahliyan (4),20/20,14/20
+Biomarker,B,"S11–S13, S19, S20, S23, S24","Kazhdumi (3), light Gadvan (3), Fahliyan (1)",14/20,7/20
+Biomarker,C,"S1–S5, S8–S10, S18, S21, S22","Sarvak (9), heavy Gadvan (2)",3/20,1/20
+Biomarker,D,"S6, S7",Northern upper Sarvak (2),20/20,6/20
+HRGC,I1,S14–S17,Fahliyan (4),20/20,5/20
+HRGC,I2,"S11–S13, S19, S20, S23, S24","Kazhdumi (3), light Gadvan (3), Fahliyan (1)",17/20,5/20
+HRGC,I3,"S1–S9, S18, S21",Sarvak (11),15/20,15/20
+HRGC,I4,"S10, S22",Heavy Gadvan (2),20/20,19/20
+Integrated,I1,S14–S17,Fahliyan (4),20/20,12/20
+Integrated,I2,"S11–S13, S19, S20, S23, S24","Kazhdumi (3), light Gadvan (3), Fahliyan (1)",12/20,9/20
+Integrated,I3,"S1–S9, S18, S21",Sarvak (11),11/20,9/20
+Integrated,I4,"S10, S22",Heavy Gadvan (2),20/20,3/20

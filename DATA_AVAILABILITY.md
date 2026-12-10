@@ -1,0 +1,2 @@
+# Data availability (candidate)
+The two input matrices contain 24 oils, 15 biomarker indices and 87 positive HRGC ratios, extracted from manuscript tables. HRGC ratios are log-transformed once in the pipeline. Reported reference tables are separate from calculated outputs. No imputation is used. Raw chromatograms, peak intensities and replicate injections are not supplied. Redistribution requires author/data-owner approval. No public repository URL is available yet.

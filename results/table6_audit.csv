@@ -1,0 +1,5 @@
+group,reported_exact,reported_eligible,computed_exact,computed_eligible,computed_pct
+A,20,20,20,20,100.0
+B,16,17,16,17,94.11764705882354
+C,12,13,12,13,92.3076923076923
+D,22,22,22,22,100.0

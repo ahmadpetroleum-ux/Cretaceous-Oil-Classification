@@ -1,0 +1,25 @@
+sample_id,reservoir_group,previous_RC2_group,changed,source
+S1,Sarvak,Sarvak,False,Original manuscript Figure 4; heavy/light distinction from study grouping
+S2,Sarvak,Sarvak,False,Original manuscript Figure 4; heavy/light distinction from study grouping
+S3,Sarvak,Sarvak,False,Original manuscript Figure 4; heavy/light distinction from study grouping
+S4,Sarvak,Sarvak,False,Original manuscript Figure 4; heavy/light distinction from study grouping
+S5,Sarvak,Sarvak,False,Original manuscript Figure 4; heavy/light distinction from study grouping
+S6,Sarvak,Sarvak,False,Original manuscript Figure 4; heavy/light distinction from study grouping
+S7,Sarvak,Sarvak,False,Original manuscript Figure 4; heavy/light distinction from study grouping
+S8,Sarvak,Sarvak,False,Original manuscript Figure 4; heavy/light distinction from study grouping
+S9,Sarvak,Sarvak,False,Original manuscript Figure 4; heavy/light distinction from study grouping
+S10,Heavy Gadvan,Heavy Gadvan,False,Original manuscript Figure 4; heavy/light distinction from study grouping
+S11,Light Gadvan,Kazhdumi,True,Original manuscript Figure 4; heavy/light distinction from study grouping
+S12,Kazhdumi,Kazhdumi,False,Original manuscript Figure 4; heavy/light distinction from study grouping
+S13,Kazhdumi,Kazhdumi,False,Original manuscript Figure 4; heavy/light distinction from study grouping
+S14,Fahliyan,Fahliyan,False,Original manuscript Figure 4; heavy/light distinction from study grouping
+S15,Fahliyan,Fahliyan,False,Original manuscript Figure 4; heavy/light distinction from study grouping
+S16,Fahliyan,Fahliyan,False,Original manuscript Figure 4; heavy/light distinction from study grouping
+S17,Fahliyan,Fahliyan,False,Original manuscript Figure 4; heavy/light distinction from study grouping
+S18,Sarvak,Sarvak,False,Original manuscript Figure 4; heavy/light distinction from study grouping
+S19,Light Gadvan,Light Gadvan,False,Original manuscript Figure 4; heavy/light distinction from study grouping
+S20,Kazhdumi,Light Gadvan,True,Original manuscript Figure 4; heavy/light distinction from study grouping
+S21,Sarvak,Sarvak,False,Original manuscript Figure 4; heavy/light distinction from study grouping
+S22,Heavy Gadvan,Heavy Gadvan,False,Original manuscript Figure 4; heavy/light distinction from study grouping
+S23,Light Gadvan,Light Gadvan,False,Original manuscript Figure 4; heavy/light distinction from study grouping
+S24,Fahliyan,Fahliyan,False,Original manuscript Figure 4; heavy/light distinction from study grouping

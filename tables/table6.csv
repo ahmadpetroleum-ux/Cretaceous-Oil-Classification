@@ -1,0 +1,5 @@
+Three-PC group,Number of oils,Corresponding two-PC group,Exact recovery in eligible three-PC GMM refits,Exact recovery (%)
+A,4,A,20/20,100.00
+B,7,B,16/17,94.12
+C,11,C + D,12/13,92.31
+D,2,C + D,22/22,100.00

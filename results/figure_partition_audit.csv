@@ -1,0 +1,13 @@
+figure,input,PC,K,ARI_vs_GMM
+9,Biomarker,2,3,1.0
+9,HRGC,2,4,1.0
+9,Integrated,2,4,1.0
+9,Biomarker,3,4,1.0
+9,HRGC,3,4,1.0
+9,Integrated,3,4,1.0
+10,Biomarker,2,3,0.601427115188583
+10,HRGC,2,4,1.0
+10,Integrated,2,4,0.8937030618139804
+10,Biomarker,3,4,0.8520247256212943
+10,HRGC,3,4,0.5581008682800666
+10,Integrated,3,4,0.8037365052686017

@@ -1,0 +1,18 @@
+{
+  "biomarkers": {
+    "source_cells": 360,
+    "csv_cells": 360,
+    "mismatches": 0,
+    "nonpositive": 0,
+    "min": "0.004",
+    "max": "1.44"
+  },
+  "hrgc_raw": {
+    "source_cells": 2088,
+    "csv_cells": 2088,
+    "mismatches": 0,
+    "nonpositive": 0,
+    "min": "0.1169",
+    "max": "11.0656"
+  }
+}

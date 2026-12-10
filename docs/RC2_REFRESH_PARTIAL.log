@@ -1,0 +1,99 @@
+primary_loo_verified 144 OK
+spectral_loo_verified 1440 OK
+weight_grid_complete 1008 OK
+PASS: input matrices, 66 partitions, 2592 LOO records, 60 chains, 15 posterior matrices, 3 consensus matrices
+     input   PC1_pct   PC2_pct   PC3_pct  PC12_pct  PC123_pct  max_variance_difference
+ Biomarker 50.879379 21.637135 12.357630 72.516515  84.874145             9.367507e-17
+      HRGC 41.126598 20.443281 12.235105 61.569879  73.804984             9.280771e-17
+Integrated 44.350204 19.313076  9.943286 63.663280  73.606566             9.540979e-17
+Ts/(Ts+Tm)                 0.944772
+Dia/(Dia+Reg)              0.910323
+C19-29 TRC/C29-35 17a H    0.902370
+Pr/Ph                      0.888716
+C29/C30 hopane             0.887222
+dtype: float64
+                   PC3_eigenvector  ...  absolute_contribution
+Pr/Ph                    -0.401083  ...               1.134598
+C29 ββ/(ββ + αα)          0.437512  ...               0.913754
+Pr/n-C17                 -0.259905  ...               0.718330
+C29 ααα 20S/(S+R)         0.306286  ...               0.665140
+C28/C29 sterane           0.448531  ...               0.260252
+
+[5 rows x 4 columns]
+                    C       D      B      A
+Ts/(Ts+Tm)      0.162  0.1485  0.243  0.402
+Dia/(Dia+Reg)   0.082  0.0935  0.177  0.335
+C29/C30 hopane  1.177  1.1260  0.969  0.982
+                mean    max
+input                      
+Biomarker   0.233333  0.925
+HRGC        0.577292  1.775
+Integrated  0.340417  1.625
+     input group   c   metric  reported_pct  rerun_pct  difference_pp  absolute_pp  mcse_pp     rhat    bulk_ess
+      HRGC    I3 2.0 Together        48.155     49.545          1.390        1.390 0.818751 1.000852 3729.252640
+      HRGC    I3 1.0    Exact         8.560      7.125         -1.435        1.435 0.524032 1.001742 2409.850493
+      HRGC    I3 1.0 Together        10.075      8.485         -1.590        1.590 0.600031 1.001876 2156.843754
+Integrated    I3 2.0 Together        46.580     48.205          1.625        1.625 1.568634 1.006642 1014.748377
+      HRGC    I2 1.0 Together        40.780     39.005         -1.775        1.775 0.717839 1.000333 4617.241493
+cells 72 MAE 0.38368055555555525
+over 2 MCSE 10
+constant 1
+1.0066423005990124
+     input group  reported_together  computed_together  reported_exact  computed_exact
+ Biomarker     A                 20                 20              14              14
+ Biomarker     B                 14                 14               7               7
+ Biomarker     C                  3                  3               1               1
+ Biomarker     D                 20                 20               6               6
+      HRGC    I1                 20                 20               5               5
+      HRGC    I2                 17                 17               5               5
+      HRGC    I3                 15                 15              15              15
+      HRGC    I4                 20                 20              19              19
+Integrated    I1                 20                 20              12              12
+Integrated    I2                 12                 12               9               9
+Integrated    I3                 11                 11               9               9
+Integrated    I4                 20                 20               3               3
+group  reported_exact  reported_eligible  computed_exact  computed_eligible  computed_pct
+    A              20                 20              20                 20    100.000000
+    B              16                 17              16                 17     94.117647
+    C              12                 13              12                 13     92.307692
+    D              22                 22              22                 22    100.000000
+     input    pair   c   metric  reported  computed  difference
+ Biomarker   S6–S7 0.5 together    99.650    99.665       0.015
+ Biomarker   S6–S7 0.5    exact    88.360    87.910      -0.450
+ Biomarker   S6–S7 1.0 together    98.505    98.565       0.060
+ Biomarker   S6–S7 1.0    exact    80.015    79.980      -0.035
+ Biomarker   S6–S7 2.0 together    97.745    97.760       0.015
+ Biomarker   S6–S7 2.0    exact    67.855    67.990       0.135
+      HRGC   S6–S7 0.5 together    91.400    91.170      -0.230
+      HRGC   S6–S7 0.5    exact     0.370     0.420       0.050
+      HRGC   S6–S7 1.0 together    84.205    84.675       0.470
+      HRGC   S6–S7 1.0    exact     0.120     0.075      -0.045
+      HRGC   S6–S7 2.0 together    90.855    90.790      -0.065
+      HRGC   S6–S7 2.0    exact     0.005     0.010       0.005
+Integrated   S6–S7 0.5 together    97.995    97.900      -0.095
+Integrated   S6–S7 0.5    exact    17.735    18.570       0.835
+Integrated   S6–S7 1.0 together    91.540    91.570       0.030
+Integrated   S6–S7 1.0    exact     8.750     8.580      -0.170
+Integrated   S6–S7 2.0 together    88.870    89.145       0.275
+Integrated   S6–S7 2.0    exact     1.095     1.165       0.070
+ Biomarker S10–S22 0.5 together    72.175    72.385       0.210
+ Biomarker S10–S22 0.5    exact     2.100     1.940      -0.160
+ Biomarker S10–S22 1.0 together    72.255    72.335       0.080
+ Biomarker S10–S22 1.0    exact     0.680     0.645      -0.035
+ Biomarker S10–S22 2.0 together    92.555    92.510      -0.045
+ Biomarker S10–S22 2.0    exact     0.050     0.075       0.025
+      HRGC S10–S22 0.5 together    97.555    97.780       0.225
+      HRGC S10–S22 0.5    exact    85.550    85.635       0.085
+      HRGC S10–S22 1.0 together    93.825    94.120       0.295
+      HRGC S10–S22 1.0    exact    67.970    69.030       1.060
+      HRGC S10–S22 2.0 together    92.840    92.840       0.000
+      HRGC S10–S22 2.0    exact    49.635    50.460       0.825
+Integrated S10–S22 0.5 together    88.270    88.550       0.280
+Integrated S10–S22 0.5    exact    34.085    34.015      -0.070
+Integrated S10–S22 1.0 together    77.050    76.960      -0.090
+Integrated S10–S22 1.0    exact    17.460    17.415      -0.045
+Integrated S10–S22 2.0 together    79.125    79.975       0.850
+Integrated S10–S22 2.0    exact     2.140     2.325       0.185
+RUN plot_loo_verified.py
+RUN plot_spectral_verified.py
+RUN plot_verified_figures.py

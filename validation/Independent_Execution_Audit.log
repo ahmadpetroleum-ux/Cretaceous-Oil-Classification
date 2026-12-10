@@ -1,0 +1,42 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+moviepy 2.2.1 has requirement pillow<12.0,>=9.2.0, but you have pillow 12.3.0.
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+arviz==1.1.0
+matplotlib==3.10.8
+numpy==2.3.5
+pandas==2.2.3
+python-docx==1.2.0
+scikit-learn==1.8.0
+scipy==1.17.0
+threadpoolctl==3.6.0
+primary_loo_verified 144 OK
+spectral_loo_verified 1440 OK
+weight_grid_complete 1008 OK
+PASS: input matrices, 66 partitions, 2592 LOO records, 60 chains, 15 posterior matrices, 3 consensus matrices
+CHECK_EXIT=0
+Biomarker 2 PC: BIC, GMM and 10 spectral partitions PASS
+Biomarker 3 PC: BIC, GMM and 10 spectral partitions PASS
+HRGC 2 PC: BIC, GMM and 10 spectral partitions PASS
+HRGC 3 PC: BIC, GMM and 10 spectral partitions PASS
+Integrated 2 PC: BIC, GMM and 10 spectral partitions PASS
+Integrated 3 PC: BIC, GMM and 10 spectral partitions PASS
+PASS: 24 BIC values and 66 independently refitted partitions
+PROTOCOL_EXIT=0
+primary_loo_verified 144 OK
+spectral_loo_verified 1440 OK
+weight_grid_complete 1008 OK
+PASS: input matrices, 66 partitions, 2592 LOO records, 60 chains, 15 posterior matrices, 3 consensus matrices
+Prepared Figure 11 and 12 inputs from saved results.
+Exported tables 1–7; Table 6 uses saved refit records.
+     input   c  draws  max_matrix_difference
+ Biomarker 0.5  20000                    0.0
+ Biomarker   1  20000                    0.0
+ Biomarker   2  20000                    0.0
+      HRGC 0.5  20000                    0.0
+      HRGC   1  20000                    0.0
+      HRGC   2  20000                    0.0
+Integrated 0.5  20000                    0.0
+Integrated   1  20000                    0.0
+Integrated   2  20000                    0.0
+pair max diff 1.4210854715202004e-14
+FINAL_OUTPUTS_EXIT=0

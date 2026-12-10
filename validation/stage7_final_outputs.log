@@ -1,0 +1,17 @@
+primary_loo_verified 144 OK
+spectral_loo_verified 1440 OK
+weight_grid_complete 1008 OK
+PASS: input matrices, 66 partitions, 2592 LOO records, 60 chains, 15 posterior matrices, 3 consensus matrices
+Prepared Figure 11 and 12 inputs from saved results.
+Exported tables 1–7; Table 6 uses saved refit records.
+     input   c  draws  max_matrix_difference
+ Biomarker 0.5  20000                    0.0
+ Biomarker   1  20000                    0.0
+ Biomarker   2  20000                    0.0
+      HRGC 0.5  20000                    0.0
+      HRGC   1  20000                    0.0
+      HRGC   2  20000                    0.0
+Integrated 0.5  20000                    0.0
+Integrated   1  20000                    0.0
+Integrated   2  20000                    0.0
+pair max diff 1.4210854715202004e-14

@@ -1,0 +1,16 @@
+input,PC,c,chains,draws,max_error
+Biomarker,2,0.5,4,20000,0.0
+Biomarker,2,1.0,4,20000,0.0
+Biomarker,2,2.0,4,20000,0.0
+Biomarker,3,0.5,4,20000,0.0
+Biomarker,3,1.0,4,20000,0.0
+Biomarker,3,2.0,4,20000,0.0
+HRGC,2,0.5,4,20000,0.0
+HRGC,2,1.0,4,20000,0.0
+HRGC,2,2.0,4,20000,0.0
+HRGC,3,0.5,4,20000,0.0
+HRGC,3,1.0,4,20000,0.0
+HRGC,3,2.0,4,20000,0.0
+Integrated,3,0.5,4,20000,0.0
+Integrated,3,1.0,4,20000,0.0
+Integrated,3,2.0,4,20000,0.0

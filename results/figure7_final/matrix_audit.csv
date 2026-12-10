@@ -1,0 +1,10 @@
+input,c,draws,max_matrix_difference
+Biomarker,0.5,20000,0.0
+Biomarker,1,20000,0.0
+Biomarker,2,20000,0.0
+HRGC,0.5,20000,0.0
+HRGC,1,20000,0.0
+HRGC,2,20000,0.0
+Integrated,0.5,20000,0.0
+Integrated,1,20000,0.0
+Integrated,2,20000,0.0

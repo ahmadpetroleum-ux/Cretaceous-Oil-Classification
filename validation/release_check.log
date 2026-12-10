@@ -1,0 +1,4 @@
+primary_loo_verified 144 OK
+spectral_loo_verified 1440 OK
+weight_grid_complete 1008 OK
+PASS: input matrices, 66 partitions, 2592 LOO records, 60 chains, 15 posterior matrices, 3 consensus matrices
